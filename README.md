@@ -1,1 +1,5 @@
 # Adi-20221COM0087.github.io_Task-5-
+
+This project is a simple multi-page website built as part of a Web Development assignment. The task required creating a minimum of two webpages using HTML, CSS, and JavaScript, with clean presentation, working navigation, and at least one interactive JavaScript feature. To meet these requirements, I developed a Home page (index.html) and an About page (about.html), connected through a responsive navigation bar. I designed the layout using custom CSS for spacing, styling, and readability, and added a JavaScript button that provides basic user interaction as required.
+
+In addition to the mandatory features, I implemented several enhancements to improve user experience and aesthetics. These include a modern card-style layout, smooth hover animations, a global footer, and a fully working Dark Mode toggle, which improves UI appeal while still respecting the assignment rules. Overall, the project satisfies all original requirements while adding polished visual and interactive elements for a more professional and engaging website.
