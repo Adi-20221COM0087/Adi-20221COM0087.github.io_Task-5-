@@ -1,0 +1,150 @@
+/* =============== Global Styling =============== */
+html, body {
+    height: 100%;            /* Enables full-screen layout */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s ease;
+
+    display: flex;           /* Makes footer stay at bottom */
+    flex-direction: column; 
+}
+
+/* Light Mode Colors */
+:root {
+    --bg: #f2f2f2;
+    --text: #222;
+    --card-bg: white;
+    --nav-bg: #222;
+    --nav-text: white;
+    --footer-bg: #222;
+}
+
+/* Dark Mode Colors */
+.dark-mode {
+    --bg: #121212;
+    --text: #e6e6e6;
+    --card-bg: #1e1e1e;
+    --nav-bg: #000;
+    --nav-text: #f2f2f2;
+    --footer-bg: #000;
+}
+
+/* =============== Animated Background =============== */
+.bg-animation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, #555 1%, transparent 30%);
+    pointer-events: none;
+    animation: float 6s infinite alternate ease-in-out;
+    opacity: 0.08;
+    z-index: -1;      /* Ensures no visible extra space */
+}
+
+@keyframes float {
+    0% { transform: translate(-40px, -40px); }
+    100% { transform: translate(40px, 40px); }
+}
+
+/* =============== Navbar =============== */
+.navbar {
+    text-align: center;
+    background: var(--nav-bg);
+    color: var(--nav-text);
+    padding: 25px;
+    border-bottom: 4px solid #444;
+    position: relative;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: var(--nav-text);
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.mode-toggle {
+    background: white;
+    color: black;
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+/* =============== Card =============== */
+.card {
+    max-width: 900px;
+    background: var(--card-bg);
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+
+    flex-grow: 1; /* Helps content push footer down if needed */
+}
+
+/* Button */
+.btn {
+    background: #222;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #444;
+    transform: translateY(-3px);
+}
+
+/* =============== Footer =============== */
+.footer {
+    background: var(--footer-bg);
+    color: var(--nav-text);
+    text-align: center;
+    padding: 15px;
+
+    margin-top: auto;   /* Forces footer to bottom */
+}
+
+/* =============== Animations =============== */
+.fade-in {
+    animation: fadeIn 1.2s ease forwards;
+}
+
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
